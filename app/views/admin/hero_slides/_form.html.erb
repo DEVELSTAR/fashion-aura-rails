@@ -1,0 +1,12 @@
+<%= semantic_form_for [:admin, resource] do |f| %>
+  <%= f.inputs "Hero Slide Details" do %>
+    <%= f.input :title, hint: "Main heading for the slide" %>
+    <%= f.input :subtitle, hint: "Subheading text (optional)" %>
+    <%= f.input :button_text, hint: "Text for the call-to-action button" %>
+    <%= f.input :button_url, hint: "URL where the button should link to" %>
+    <%= f.input :position, hint: "Order position (lower numbers appear first)" %>
+    <%= f.input :active, hint: "Uncheck to hide this slide" %>
+    <%= f.input :images, as: :file, input_html: { multiple: true, direct_upload: true }, hint: "Upload slide images (recommended size: 1920x1080px). You can upload multiple images." %>
+  <% end %>
+  <%= f.actions %>
+<% end %>
