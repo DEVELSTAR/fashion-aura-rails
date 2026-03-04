@@ -183,30 +183,6 @@
   transform: translateY(-5px);
 }
 
-.home-page .floating-wa {
-    position: fixed;
-    bottom: 30px;
-    right: 30px;
-    width: 60px;
-    height: 60px;
-    background-color: #25D366;
-    color: white;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-    z-index: 1000;
-    transition: all 0.3s ease;
-    text-decoration: none;
-}
-
-.home-page .floating-wa:hover {
-    transform: scale(1.1) translateY(-5px);
-    background-color: #128C7E;
-    color: white;
-}
-
 .home-page footer {
   padding: 4rem 0;
   border-top: 1px solid #eeeeee;
