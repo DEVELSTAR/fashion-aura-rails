@@ -24,7 +24,6 @@
     font-weight: 500;
     letter-spacing: 1px;
     text-transform: uppercase;
-    border-bottom: 1px solid #333;
 }
 
 .home-page .blinking {
@@ -189,4 +188,9 @@
   text-align: center;
   color: #666666;
   font-size: 0.9rem;
+}
+
+a, a:link, a:visited {
+    color: #38678b;
+    text-decoration: none;
 }

@@ -26,12 +26,11 @@ body {
     font-weight: 500;
     letter-spacing: 1px;
     text-transform: uppercase;
-    border-bottom: 1px solid #333333;
 }
 
 .top-bar a {
     color: #ffffff;
-    text-decoration: underline;
+    text-decoration: none;
     margin-left: 8px;
 }
 
@@ -550,7 +549,7 @@ section {
 }
 
 .contact-details a:hover {
-    text-decoration: underline;
+    text-decoration: none;
 }
 
 .whatsapp-group {
