@@ -1,0 +1,205 @@
+<% content_for :title, "About FashionAura | Our Story" %>
+<% content_for :head do %>
+  <meta name="description" content="Learn about FashionAura's journey in bringing premium branded fashion to everyone at affordable prices.">
+  <link rel="stylesheet" href="/fashion-aura.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+<% end %>
+
+<!-- Header -->
+<header>
+    <div class="header-main">
+        <div class="logo-container">
+            <%= link_to root_path, class: "logo" do %>
+                <span class="fashion">Fashion</span><span class="aurah">Aurah</span>
+            <% end %>
+        </div>
+        
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" id="menuToggle">
+            <i data-lucide="menu"></i>
+        </button>
+
+        <!-- Navigation -->
+        <nav class="sub-nav" id="subNav">
+            <button class="menu-close" id="menuClose">
+                <i data-lucide="x"></i>
+            </button>
+            <%= link_to "Home", root_path %>
+            <%= link_to "About", about_path, class: "active" %>
+            <%= link_to "Contact", contact_path %>
+        </nav>
+    </div>
+</header>
+
+<!-- About Hero Section -->
+<section class="about-hero">
+    <div class="hero-content">
+        <h1>Our Story</h1>
+        <p>Premium Fashion, Accessible to Everyone</p>
+    </div>
+</section>
+
+<!-- About Content -->
+<section class="about-content">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-text">
+                <h2>Who We Are</h2>
+                <p>
+                    Fashion Aurah is more than just a fashion brand – we're a movement to make premium fashion accessible to everyone. Founded with the belief that style shouldn't come with a hefty price tag, we've been bringing high-quality, trendy fashion to wardrobes across the country.
+                </p>
+                <p>
+                    As manufacturers with years of experience in the fashion industry, we have direct access to premium brands and quality materials. This allows us to offer authentic products at up to 60% off retail prices.
+                </p>
+            </div>
+            
+            <div class="about-image">
+                <img src="/images/about-hero.jpg" alt="FashionAura Store">
+            </div>
+        </div>
+
+        <div class="mission-values">
+            <h2>Our Mission & Values</h2>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i data-lucide="gem"></i>
+                    </div>
+                    <h3>Quality First</h3>
+                    <p>We never compromise on quality. Every product is carefully selected and verified for authenticity.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i data-lucide="tag"></i>
+                    </div>
+                    <h3>Affordable Luxury</h3>
+                    <p>Premium fashion should be accessible. We offer up to 60% off on MRP for all our products.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i data-lucide="heart"></i>
+                    </div>
+                    <h3>Customer Love</h3>
+                    <p>Your satisfaction is our priority. We're here to help you find your perfect style.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i data-lucide="sparkles"></i>
+                    </div>
+                    <h3>Trend Forward</h3>
+                    <p>We stay ahead of fashion trends to bring you the latest styles and collections.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-section">
+            <h2>Our Impact</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Premium Brands</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">60%</div>
+                    <div class="stat-label">Average Savings</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4.9★</div>
+                    <div class="stat-label">Customer Rating</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="team-section">
+            <h2>Meet Our Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="/images/team-1.jpg" alt="Team Member">
+                    </div>
+                    <h3>Fashion Experts</h3>
+                    <p>Our team of fashion enthusiasts is dedicated to bringing you the best trends and styles.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="/images/team-2.jpg" alt="Team Member">
+                    </div>
+                    <h3>Quality Assurance</h3>
+                    <p>Every product goes through rigorous quality checks to ensure authenticity and excellence.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="/images/team-3.jpg" alt="Team Member">
+                    </div>
+                    <h3>Customer Support</h3>
+                    <p>Our friendly support team is always here to help you with your fashion needs.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="cta-content">
+        <h2>Ready to Discover Your Style?</h2>
+        <p>Join thousands of happy customers who've found their perfect fashion match with us.</p>
+        <%= link_to "Shop Now", root_path, class: "btn-primary" %>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-links">
+            <%= link_to "Home", root_path %>
+            <%= link_to "About", about_path, class: "active" %>
+            <%= link_to "Contact", contact_path %>
+        </div>
+        <p>&copy; <%= Time.current.year %> FashionAura. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/919944725450" class="floating-wa" target="_blank" title="Chat with us on WhatsApp">
+    <%= image_tag "whatsapp.png", alt: "WhatsApp" %>
+</a>
+
+<!-- JavaScript -->
+<script>
+  // Initialize Lucide icons
+  lucide.createIcons();
+
+  // Mobile Menu Logic
+  const menuToggle = document.getElementById('menuToggle');
+  const menuClose = document.getElementById('menuClose');
+  const subNav = document.getElementById('subNav');
+
+  if (menuToggle && menuClose && subNav) {
+      menuToggle.addEventListener('click', () => {
+          subNav.classList.add('active');
+      });
+
+      menuClose.addEventListener('click', () => {
+          subNav.classList.remove('active');
+      });
+
+      // Close menu when clicking links
+      const navLinks = subNav.querySelectorAll('a');
+      navLinks.forEach(link => {
+          link.addEventListener('click', () => {
+              subNav.classList.remove('active');
+          });
+      });
+  }
+</script>

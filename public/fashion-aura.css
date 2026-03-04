@@ -101,21 +101,6 @@ header {
     color: #ff3b3b;
 }
 
-.sub-nav a::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 2px;
-    bottom: -5px;
-    left: 0;
-    background-color: #ff3b3b;
-    transition: width 0.3s ease;
-}
-
-.sub-nav a:hover::after {
-    width: 100%;
-}
-
 /* Mobile Menu */
 .mobile-menu-toggle {
     display: none;
@@ -614,34 +599,78 @@ footer {
     font-size: 14px;
 }
 
-/* Floating WhatsApp */
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+    font-size: 13px;
+}
+
+.footer-links a:hover,
+.footer-links a.active {
+    color: #ff3b3b;
+}
+
+/* Floating WhatsApp - Simple Image Only */
 .floating-wa {
     position: fixed;
     bottom: 30px;
     right: 30px;
-    width: 60px;
-    height: 60px;
-    background: #25D366;
-    color: #ffffff;
-    border-radius: 50%;
+    width: auto;
+    height: auto;
+    background: none;
+    color: transparent;
+    border-radius: 0;
     display: flex;
     justify-content: center;
     align-items: center;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    box-shadow: none;
     z-index: 1000;
     transition: all 0.3s ease;
     text-decoration: none;
+    border: none;
+    backdrop-filter: none;
+    animation: none;
 }
 
 .floating-wa:hover {
     transform: scale(1.1) translateY(-5px);
-    background: #128C7E;
-    box-shadow: 0 10px 30px rgba(37,211,102,0.3);
 }
 
-.floating-wa i {
-    width: 28px;
-    height: 28px;
+.floating-wa:active {
+    transform: scale(1.05) translateY(-2px);
+}
+
+.floating-wa img {
+    width: 50px;
+    height: 50px;
+    transition: transform 0.3s ease;
+}
+
+.floating-wa:hover img {
+    transform: scale(1.05);
+}
+
+/* Remove tooltip for simple image */
+.floating-wa::before,
+.floating-wa::after {
+    display: none;
 }
 
 /* Mobile Responsive */

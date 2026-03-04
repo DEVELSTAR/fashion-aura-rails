@@ -224,12 +224,18 @@
 
 <!-- Footer -->
 <footer>
-    <p>&copy; <%= Time.current.year %> FashionAura. All Rights Reserved.</p>
+    <div class="footer-content">
+        <div class="footer-links">
+            <%= link_to "About", about_path %>
+            <%= link_to "Contact", contact_path %>
+        </div>
+        <p>&copy; <%= Time.current.year %> FashionAura. All Rights Reserved.</p>
+    </div>
 </footer>
 
 <!-- Floating WhatsApp Button -->
 <a href="https://wa.me/919944725450" class="floating-wa" target="_blank" title="Chat with us on WhatsApp">
-    <i data-lucide="message-circle"></i>
+    <%= image_tag "whatsapp.png", alt: "WhatsApp" %>
 </a>
 
 <!-- JavaScript -->
