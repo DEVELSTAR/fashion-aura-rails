@@ -65,5 +65,5 @@ gem "importmap-rails", "~> 2.2"
 
 gem "activeadmin", "~> 3.4"
 gem "dartsass-rails"
-gem "psych", "~> 4.0"
+gem "psych", "~> 5.3"
 gem 'ruby-lsapi', '~> 5.8'
