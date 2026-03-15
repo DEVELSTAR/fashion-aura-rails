@@ -63,7 +63,7 @@ gem "hotwire-rails", "~> 0.1.3"
 
 gem "importmap-rails", "~> 2.2"
 
-gem "activeadmin", "~> 3.4"
+gem "activeadmin", "~> 3.5"
 gem "dartsass-rails"
 gem "psych", "~> 4.0"
 gem 'ruby-lsapi', '~> 5.8'
